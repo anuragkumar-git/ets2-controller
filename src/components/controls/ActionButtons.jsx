@@ -71,13 +71,22 @@ export default function ActionButtons({
         </button>
 
         <button
+          onPointerDown={() => onPressDown("engine_start")}
+          onPointerUp={() => onPressUp("engine_start")}
+          className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-indigo-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
+        >
+          <span className="text-[10px] text-blue-300">Engine</span>
+          {compact ? "[E]" : "[ E ]"}
+        </button>
+{/* 
+        <button
           onPointerDown={() => onPressDown("lane_assist")}
           onPointerUp={() => onPressUp("lane_assist")}
           className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-indigo-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
         >
           <span className="text-[10px] text-blue-300">LANE</span>
           {compact ? "LKA" : "ASSIST"}
-        </button>
+        </button> */}
 
         <button
           onPointerDown={() => onPressDown("enter")}

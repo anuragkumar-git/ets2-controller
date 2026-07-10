@@ -4,7 +4,8 @@ export default function TopBar({ onPressUp, onPressDown }) {
   return (
     <>
       {/* Top Bar - Telemetry & Indicators */}
-      <div className="grid grid-cols-6 gap-3 mb-3">
+      {/* <div className="grid grid-cols-6 gap-3 mb-3"> */}
+      <div className="grid grid-cols-5 gap-3 mb-3">
         <div className="col-span-2 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
           <button
             onPointerDown={() => onPressDown("menu")}
@@ -65,7 +66,7 @@ export default function TopBar({ onPressUp, onPressDown }) {
             Horn
           </button>
         </div>
-        <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
+        {/* <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
           <button
             onPointerDown={() => onPressDown("engine_start")}
             onPointerUp={() => onPressUp("engine_start")}
@@ -73,7 +74,7 @@ export default function TopBar({ onPressUp, onPressDown }) {
           >
             Engine St/Sp
           </button>
-        </div>
+        </div> */}
       </div>
     </>
   );
