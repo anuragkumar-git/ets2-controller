@@ -5,13 +5,13 @@ import basicSsl from "@vitejs/plugin-basic-ssl";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
-  build: {
+  // build: {
 
-    outDir: "../controller-backend/client",
+  //   outDir: "../controller-backend/client",
 
-    emptyOutDir: true
+  //   emptyOutDir: true
 
-  },
+  // },
   plugins: [
     react(),
     tailwindcss(),
