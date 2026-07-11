@@ -5,7 +5,7 @@ export default function TopBar({ onPressUp, onPressDown }) {
     <>
       {/* Top Bar - Telemetry & Indicators */}
       {/* <div className="grid grid-cols-6 gap-3 mb-3"> */}
-      <div className="grid grid-cols-5 gap-3 mb-3">
+      <div className="grid grid-cols-6 gap-3 mb-3">
         <div className="col-span-2 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
           <button
             onPointerDown={() => onPressDown("menu")}
@@ -14,13 +14,12 @@ export default function TopBar({ onPressUp, onPressDown }) {
           >
             ESC
           </button>
-          <button
-            onPointerDown={() => onPressDown("menu")}
-            onPointerUp={() => onPressUp("menu")}
+          {/* <button
+            // should change center cosole action button and cmarapad
             className="flex-1 bg-slate-900 active:bg-blue-600 rounded-lg text-[10px] font-bold"
           >
-            F1 Hold
-          </button>
+            Config
+          </button> */}
           <button
             onPointerDown={() => onPressDown("side_mirrors")}
             onPointerUp={() => onPressUp("side_mirrors")}
@@ -66,15 +65,29 @@ export default function TopBar({ onPressUp, onPressDown }) {
             Horn
           </button>
         </div>
-        {/* <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
-          <button
-            onPointerDown={() => onPressDown("engine_start")}
-            onPointerUp={() => onPressUp("engine_start")}
+        <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
+          {/* <button
+            onPointerDown={() => onPressDown("modifier1")}
+            onPointerUp={() => onPressUp("modifier1")}
             className="flex-1 bg-slate-900 active:bg-blue-600 rounded-lg text-[10px] font-bold"
           >
-            Engine St/Sp
+            M1| Back
+          </button> */}
+          <button
+            onPointerDown={() => onPressDown("modifier2")}
+            onPointerUp={() => onPressUp("modifier2")}
+            className="flex-1 bg-slate-900 active:bg-blue-600 rounded-lg text-[10px] font-bold"
+          >
+            LB
           </button>
-        </div> */}
+          <button
+            onPointerDown={() => onPressDown("modifier3")}
+            onPointerUp={() => onPressUp("modifier3")}
+            className="flex-1 bg-slate-900 active:bg-blue-600 rounded-lg text-[10px] font-bold"
+          >
+            RB
+          </button>
+        </div>
       </div>
     </>
   );

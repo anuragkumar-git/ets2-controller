@@ -1,39 +1,4 @@
-// import React from "react";
 
-// export default function ActionButtons({ onPressDown, onPressUp }) {
-//   return (
-//     <div className="grid grid-cols-2 grid-rows-2 gap-3 flex-1">
-//       <button
-//         onPointerDown={() => onPressDown("trailer")}
-//         onPointerUp={() => onPressUp("trailer")}
-//         className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-amber-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center"
-//       >
-//         <span className="text-[10px] text-blue-300">TRAILER</span>[ T ]
-//       </button>
-//       <button
-//         onPointerDown={() => onPressDown("hazard")}
-//         onPointerUp={() => onPressUp("hazard")}
-//         className="bg-red-900/30 border border-red-900/40 rounded-xl active:bg-red-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center text-red-400 active:text-white"
-//       >
-//         <span className="text-xl">⚠️</span>HAZARD
-//       </button>
-//       <button
-//         onPointerDown={() => onPressDown("lane")}
-//         onPointerUp={() => onPressUp("lane")}
-//         className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-indigo-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center"
-//       >
-//         <span className="text-[10px] text-blue-300">LANE</span>ASSIST
-//       </button>
-//       <button
-//         onPointerDown={() => onPressDown("enter")}
-//         onPointerUp={() => onPressUp("enter")}
-//         className="bg-blue-900 border border-blue-700 rounded-xl active:bg-blue-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center"
-//       >
-//         <span className="text-[10px] text-blue-300">WORLD</span>ENTER
-//       </button>
-//     </div>
-//   );
-// }
 import React from "react";
 
 export default function ActionButtons({
@@ -62,18 +27,19 @@ export default function ActionButtons({
         </button>
 
         <button
-          onPointerDown={() => onPressDown("hazard")}
-          onPointerUp={() => onPressUp("hazard")}
-          className="bg-red-900/30 border border-red-900/40 rounded-xl active:bg-red-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center text-red-400 active:text-white p-2"
+          onPointerDown={() => onPressDown("dashbord_display_mode")}
+          onPointerUp={() => onPressUp("dashbord_display_mode")}
+          className="bg-slate-900 active:bg-cyan-700 border border-blue-950  rounded-xl font-bold text-xs tracking-widest flex flex-col items-center justify-center text-white p-2"
         >
-          <span>{compact ? "⚠" : "⚠️"}</span>
-          {compact ? "HZD" : "HAZARD"}
+          <span className="text-blue-300">{compact ? "⚠" : "DASH DISPLAY"}</span>
+          {compact ? "[I]" : "[ I ]"}
+          
         </button>
 
         <button
           onPointerDown={() => onPressDown("engine_start")}
           onPointerUp={() => onPressUp("engine_start")}
-          className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-indigo-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
+          className="bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-cyan-700 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
         >
           <span className="text-[10px] text-blue-300">Engine</span>
           {compact ? "[E]" : "[ E ]"}
@@ -91,7 +57,7 @@ export default function ActionButtons({
         <button
           onPointerDown={() => onPressDown("enter")}
           onPointerUp={() => onPressUp("enter")}
-          className="bg-blue-900 border border-blue-700 rounded-xl active:bg-blue-600 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
+          className="bg-blue-900 border border-blue-700 rounded-xl active:bg-cyan-700 font-bold text-xs tracking-widest flex flex-col items-center justify-center p-2"
         >
           <span className="text-[10px] text-blue-300">WORLD</span>
           ENTER

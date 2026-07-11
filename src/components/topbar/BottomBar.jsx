@@ -5,7 +5,7 @@ export default function BottomBar({ onPressUp, onPressDown }) {
     <>
       {/* Top Bar - Telemetry & Indicators */}
       {/* <div className="grid grid-cols-5 gap-3 my-3 text-[10px]"> */}
-      <div className="grid grid-cols-3 gap-3 my-3 text-[10px]">
+      <div className="grid grid-cols-4 gap-3 my-3 text-[10px]">
          <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
           <button
             onPointerDown={() => onPressDown("lift_axle")}
@@ -37,16 +37,16 @@ export default function BottomBar({ onPressUp, onPressDown }) {
           >
             map
           </button>
-          {/* <button
+          <button
             onPointerDown={() => onPressDown("beacon")}
             onPointerUp={() => onPressUp("beacon")}
             className="flex-1 h-12 bg-[#0a192f] border border-blue-900/40 rounded-xl active:bg-emerald-600   font-bold"
           >
             beacon
-          </button> */}
+          </button>
         </div>
      
-        {/* <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
+        <div className="col-span-1 flex gap-2 bg-[#0a192f]/60 border border-blue-950 p-1 rounded-xl">
           <button
             onPointerDown={() => onPressDown("interior_camera")}
             onPointerUp={() => onPressUp("interior_camera")}
@@ -68,7 +68,7 @@ export default function BottomBar({ onPressUp, onPressDown }) {
           >
             C3
           </button>
-        </div> */}
+        </div>
           <div className="col-span-1 flex gap-2">
           <button
             onPointerDown={() => onPressDown("left_indicator")}
